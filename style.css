@@ -1,0 +1,32 @@
+#content {
+  width: 300px;
+  border: solid 2px;
+  border-radius: 20px;
+  padding: 5px;
+}
+.buy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  i {
+    color: orange;
+  }
+}
+.cart {
+  display: flex;
+  justify-content: space-between;
+}
+img {
+  width: 300px;
+}
+h3 {
+  margin: 0;
+}
+button {
+  color: white;
+  cursor: pointer;
+  background-color: green;
+  border: none;
+  border-radius: 5px;
+  padding: 0px 20px;
+}
